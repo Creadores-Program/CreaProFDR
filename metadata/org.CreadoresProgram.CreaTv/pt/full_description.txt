@@ -9,7 +9,7 @@ O CreaTV oferece suporte às plataformas de streaming mais populares:
 - 🟣 **Twitch**
 - 🟢 **Kick**
 - 🖤 **TikTok Live**
-- 🔴 **YouTube Live** *(Implementado via iframe API para contornar restrições anti-bot)*
+- 🔴 **YouTube Live**
 
 ---
 
@@ -43,15 +43,7 @@ Atualmente, o chat ao vivo é **suportado apenas para a Twitch**.
 
 ## ⚠️ Problemas Conhecidos e Notas Técnicas
 
-### 1. Atrasos ou Reinício do Backend (Render.com)
-Às vezes, ao reproduzir um vídeo do YouTube ou ao iniciar uma transmissão de outra plataforma, o aplicativo pode exibir **erros sem contexto** ou **timeout**.
-- **Causa:** Para disponibilizar o aplicativo de forma totalmente gratuita, o servidor backend está hospedado na plataforma **Render.com** (plano gratuito). Se a instância entrar em modo de suspensão por inatividade, levará alguns segundos para reiniciar.
-- **Solução:** Se a transmissão falhar na primeira tentativa, **basta aguardar 3 segundos e tentar novamente**.
-
-### 2. Desempenho em Versões Antigas do Android (Android 2.3 - 4.4)
-- Em dispositivos com Android 2.3 a 4.4 (Gingerbread / KitKat), podem ocorrer **lags ou bugs** em transmissões do YouTube Live. Isso ocorre porque a `iframe API` do YouTube não é otimizada para a versão antiga do WebView do sistema.
-
-### 3. Proxy TLS 1.2 / 1.3 (Android 2.3 - 3.3)
+### Proxy TLS 1.2 / 1.3 (Android 2.3 - 3.3)
 - Suporte proxy **TLS 1.2/1.3** para **Android 2.3 a 3.3** está atualmente em **fase experimental**, para que falhas de conexão ou instabilidade possam ocorrer ao se conectar com servidores modernos.
 
 ---
@@ -59,6 +51,7 @@ Atualmente, o chat ao vivo é **suportado apenas para a Twitch**.
 ## 🎨 Créditos
 
 - **Design do logotipo:** zManuReal_
+- **Reescrever [Streamlink](https://github.com/streamlink/streamlink) para Java:** Google AI Studio
 
 ---
 

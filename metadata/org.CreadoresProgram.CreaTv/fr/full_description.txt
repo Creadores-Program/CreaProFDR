@@ -9,7 +9,7 @@ CreaTV prend en charge les plateformes de streaming les plus populaires :
 - 🟣 **Twitch**
 - 🟢 **Kick**
 - 🖤 **TikTok Live**
-- 🔴 **YouTube Live** *(Intégré via l'API iframe pour contourner les restrictions anti-bot)*
+- 🔴 **YouTube Live**
 
 ---
 
@@ -43,21 +43,14 @@ Actuellement, le chat en direct est **pris en charge uniquement pour Twitch**.
 
 ## ⚠️ Problèmes Connus et Notes Techniques
 
-### 1. Délais et Redémarrage du Backend (Render.com)
-Parfois, lors du lancement d'une vidéo YouTube ou d'un flux d'une autre plateforme, l'application peut afficher des **erreurs sans contexte** ou un **dépassement de délai (timeout)**.
-- **Cause :** Afin de proposer l'application de manière entièrement gratuite, le serveur backend est hébergé sur la plateforme **Render.com** (offre gratuite). Si l'instance se met en veille en raison d'une inactivité, elle prendra quelques secondes à redémarrer.
-- **Solution :** Si la diffusion échoue au premier essai, **attendez simplement 3 secondes et réessayez**.
-
-### 2. Performances sur les Anciennes Versions d'Android (Android 2.3 - 4.4)
-- Sur les versions Android 2.3 à 4.4 (Gingerbread / KitKat), des **ralentissements (lag) ou des bugs** peuvent survenir lors de la lecture sur YouTube Live. Cela est dû à l'API iframe de YouTube qui n'est pas optimisée pour la version obsolète du Webview de ces systèmes.
-
-### 3. Proxy TLS 1.2 / 1.3 (Android 2.3 - 3.3)
+### Proxy TLS 1.2 / 1.3 (Android 2.3 - 3.3)
 - Proxy support **TLS 1.2/1.3** pour **Android 2.3 à 3.3** est actuellement en phase expérimentale**, de sorte que des pannes de connexion ou d'instabilité peuvent se produire lors de la connexion avec des serveurs modernes.
 
 ---
 ## 🎨 Crédits
 
 - **Design du logo :** zManuReal_
+- **Réécrire [Streamlink](https://github.com/streamlink/streamlink) vers Java:** Google AI Studio
 
 ---
 
